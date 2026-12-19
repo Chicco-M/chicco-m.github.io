@@ -18,7 +18,7 @@ labels:
 summary: "A web app for UH Mānoa ICS students with a course browser, a schedule builder, and an AI chat assistant that answers advising questions using UH course and degree data."
 ---
 
-<img class="img-fluid" src="../img/ebicsa/ebicsa-landing.png">
+<img class="img-fluid" src="../img/landing.png">
 
 ## Overview
 
@@ -52,7 +52,7 @@ Because that logic is all in one route, most of these features never touched the
 
 My teammates were Rodemar Cadiz, Rocky Acasio, and Jonathan Chung. Rodemar built the landing page, sign-in and sign-up, the navbar, onboarding, the Profile page, and account settings (profile pictures, password change, account deletion). Rocky built the Schedule Builder, the Manual Builder, and My Schedules, where students save and compare schedules. Jonathan built the course browser and the course data, including a sync that pulls courses and sections straight from UH's course system.
 
-<img class="img-fluid" src="../img/ebicsa/ebicsa-chat.png">
+<img class="img-fluid" src="../img/chatwidget2.png">
 
 *The chat assistant answering a course question with course cards and suggested follow-up questions.*
 
@@ -66,9 +66,9 @@ My teammates were Rodemar Cadiz, Rocky Acasio, and Jonathan Chung. Rodemar built
 - Our first milestone merge took more than five hours in one night because several people had changed the same files. After that, we gave each shared file one owner and merged schema changes the same day they were made, and later merges went much more smoothly.
 - Deploying to Vercel builds the app but doesn't update or seed the database, so after database changes I had to update the production database myself.
 
-<img class="img-fluid" src="../img/ebicsa/ebicsa-profile.png">
+<img class="img-fluid" src="../img/profile-courses.png">
 
-*The Profile page, where students set their degree pathway and completed courses, or import them from a transcript.*
+*The Profile page, where students set their completed courses, or import them from a transcript.*
 
 ## Links
 
