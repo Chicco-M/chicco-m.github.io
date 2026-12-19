@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/ebicsa/ebicsa-square.png
+image: img/ebicsa-logo-512.png
 title: "Even Better ICS Advising (EBICSA)"
 date: 2026
 published: true
