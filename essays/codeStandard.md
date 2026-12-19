@@ -4,7 +4,7 @@ type: essay
 title: "Let's reflect on ESLint"
 # All dates must be YYYY-MM-DD format!
 date: 2026-09-24
-published: true
+published: false
 labels:
   - Typescript
   - ESLint
