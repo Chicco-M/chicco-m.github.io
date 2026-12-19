@@ -4,7 +4,7 @@ type: essay
 title: "TS = TypeScript, not This"
 # All dates must be YYYY-MM-DD format!
 date: 2026-09-10
-published: true
+published: false
 labels:
   - Typescript
   - ICS 314
